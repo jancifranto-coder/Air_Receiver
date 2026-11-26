@@ -2,6 +2,10 @@ AirReceiver for Windows
 ======================
 Air Screen Mirroring Receiver 1.7.41.0 (x86), originally by Yan Liu
 
+
+!!! DOWNLOAD FROM THE RELEASES TAB THERE WILL BE THE NEW VERSIONS !!!
+
+
 Install
 -------
 1. Run AirReceiver-Setup.exe. Use Windows 11 or Windows 10 version 2004
